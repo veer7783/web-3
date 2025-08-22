@@ -155,7 +155,7 @@ export const HomePage: React.FC = () => {
       {/* Stats Section - Overlapping Design */}
       <motion.section
         style={{ y: y2 }}
-        className="relative mt-20 z-10 pb-20"
+        className="relative mt-20 z-10 pb-20 pt-20"
       >
         <div className="container mx-auto px-6">
           <motion.div
